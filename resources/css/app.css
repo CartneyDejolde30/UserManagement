@@ -1,0 +1,190 @@
+:root {
+    --app-sidebar-width: 280px;
+    --app-bg: #f4f6f9;
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.auth-body,
+.app-body {
+    background: var(--app-bg);
+}
+
+.auth-shell {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.auth-card,
+.content-card,
+.stat-card {
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, .06);
+    border-radius: 8px;
+}
+
+.auth-card {
+    max-width: 480px;
+    padding: 32px;
+    width: 100%;
+}
+
+.brand-mark {
+    align-items: center;
+    background: #0d6efd;
+    border-radius: 8px;
+    color: #fff;
+    display: inline-flex;
+    height: 44px;
+    justify-content: center;
+    width: 44px;
+}
+
+.admin-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    background: #fff;
+    border-right: 1px solid rgba(15, 23, 42, .08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-height: 100vh;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    width: var(--app-sidebar-width);
+}
+
+.sidebar-brand,
+.sidebar-link {
+    align-items: center;
+    border-radius: 8px;
+    color: #334155;
+    display: flex;
+    gap: 12px;
+    padding: 11px 12px;
+    text-decoration: none;
+}
+
+.sidebar-link {
+    background: transparent;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: #eaf2ff;
+    color: #0d6efd;
+}
+
+.sidebar-nav {
+    display: grid;
+    gap: 6px;
+}
+
+.admin-main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.admin-topbar {
+    align-items: center;
+    background: #fff;
+    border-bottom: 1px solid rgba(15, 23, 42, .08);
+    display: flex;
+    min-height: 72px;
+    padding: 0 24px;
+}
+
+.admin-footer {
+    margin-top: auto;
+    padding: 20px 24px;
+}
+
+.content-card {
+    padding: 24px;
+}
+
+.stat-card {
+    align-items: center;
+    display: flex;
+    gap: 16px;
+    min-height: 118px;
+    padding: 20px;
+}
+
+.stat-icon {
+    align-items: center;
+    border-radius: 8px;
+    display: inline-flex;
+    font-size: 1.25rem;
+    height: 44px;
+    justify-content: center;
+    width: 44px;
+}
+
+.avatar {
+    border: 2px solid #fff;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatar-sm {
+    height: 40px;
+    width: 40px;
+}
+
+.avatar-xl {
+    height: 96px;
+    width: 96px;
+}
+
+.avatar-profile {
+    height: 168px;
+    width: 168px;
+}
+
+.user-menu {
+    align-items: center;
+    display: inline-flex;
+    gap: 10px;
+}
+
+.info-label {
+    color: #64748b;
+    font-size: .8125rem;
+}
+
+.table thead th {
+    color: #475569;
+    font-size: .78rem;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table td {
+    white-space: nowrap;
+}
+
+@media (max-width: 991.98px) {
+    .admin-sidebar {
+        display: none;
+    }
+
+    .admin-topbar {
+        padding: 0 16px;
+    }
+
+    .content-card {
+        padding: 18px;
+    }
+}
